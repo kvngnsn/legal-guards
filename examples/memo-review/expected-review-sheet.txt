@@ -1,0 +1,44 @@
+REVIEW SHEET: draft-memo.md | 9 sentences | sources: 1 path(s)
+Work every line: fix it, or note in your private notes why it is correct. The sheet never passes anything.
+
+== ASKS: instructions whose key terms barely appear in the draft; answer them or confirm they are answered [D3, C2]
+    16% of key terms present | missing: assess, deposit, recover, returned, security
+        ASK: Assess whether Harbor Lane may recover its security deposit and when it must be returned.
+
+== CITES: every authority and reference; anything NOT IN SOURCES came from memory: verify or drop [A1, A3]
+   REF  Section 12.1 [in sources]
+        [II. Cure deadline] Section 12.1 allows termination if Tenant "fails to pay rent within ten days of the due date."
+   CASE Kessler v. Marlow Realty [NOT IN SOURCES: verify or drop]
+        [III. Cure] See Kessler v. Marlow Realty, 412 F.3d 88 (holding that a wire transfer cures on initiation).
+
+== QUOTES: quoted text not found verbatim in the sources [A3]
+   [II. Cure deadline] NOT VERBATIM IN SOURCES: "fails to pay rent within ten days of the due date."
+
+== PARTY: does each point help the party said to make it? [B1]
+   [II. Cure deadline] SPEAKER Ridgeview: Ridgeview argues that notice was effective only on delivery to the Premises on March 4, 2026, so the ten-day cure period ran from that date.
+        test: 'if accepted, this point makes ___ more likely to win' -> the blank must be Ridgeview
+
+== ABSOLUTES: does any source, party, regime or other passage contradict this? [C3]
+   [II. Cure deadline] ONLY: Ridgeview argues that notice was effective only on delivery to the Premises on March 4, 2026, so the ten-day cure period ran from that date.
+   [II. Cure deadline] ONLY: Notice is only effective when received by Tenant personally.
+
+== INTERVALS: recompute each from the stated dates and the governing counting rule [D1]
+   [II. Cure deadline] ten days: Section 12.1 allows termination if Tenant "fails to pay rent within ten days of the due date."
+   [II. Cure deadline] ten-day: Ridgeview argues that notice was effective only on delivery to the Premises on March 4, 2026, so the ten-day cure period ran from that date.
+
+== DATES: dates that appear in no source [D1, D2]
+   [II. Cure deadline] March 16, 2026 (2026-03-16) appears in no source: compute it visibly or cite where it comes from
+        The cure period therefore expired on March 16, 2026.
+
+== NUMBERS: figures not found in the sources; show the math or cut [D1, D2]
+   [III. Cure] $225: Ridgeview may also claim a late fee of $225.
+
+== REPEATS: passages repeated under another heading; cut the repeat [E4]
+   (none)
+
+== WORDS per heading [E4]
+      13  I. Question
+      61  II. Cure deadline
+      39  III. Cure
+      11  IV. Conclusion
+     124  total
